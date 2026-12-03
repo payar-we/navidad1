@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "navidad",
+  "version": "${version}",
+  "name": "Navidad: Escudo de Regalo y Espada de Caramelo",
+  "description": "Escudo-corona, espada de caramelo, herramientas navideñas, mobs disfrazados y cofres de regalo.",
+  "authors": [],
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.navidad.NavidadMod"
+    ],
+    "client": [
+      "com.navidad.client.NavidadClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "mixins": [
+    "navidad.mixins.json"
+  ]
+}

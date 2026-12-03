@@ -1,0 +1,40 @@
+MOD NAVIDAD (Fabric 1.21.1)
+
+OBJETOS
+- Escudo Corona Navideña: nunca se rompe; clic derecho empuja mobs (cooldown 20 s) y suena Jingle Bells.
+- Espada de Bastón de Caramelo: 14 de ataque, espiral de caramelo y brillitos al golpear, 15 % de congelar 2 s.
+- Set navideño (mejor que netherite, sin pasarse): Espada, Pico, Hacha, Pala, Azada.
+    Pico = Prisa I, Pala = Velocidad I, Azada = Suerte I (mientras la llevas en la mano)
+    Espada = 25 % de curarte medio corazón al golpear; Hacha = 20 % de debilitar al enemigo 5 s
+- Cayado de Caramelo: clic derecho = salto de trineo hacia donde miras (cooldown 5 s, sin daño de caída).
+- Arco Navideño (es un arco normal con otro modelo): +1 de daño, estela roja/verde y marca al enemigo con brillo 5 s.
+
+MOBS (solo zombie, esqueleto y creeper)
+- Doble de vida. Cada uno sale disfrazado de Santa, Reno o Galleta de jengibre (al azar).
+- Zombie con el hacha navideña (de adorno, no pega más fuerte).
+- Esqueleto con el arco navideño: 15 % más rápido, dispara más lento; sus flechas hacen temblar la pantalla al pegarte.
+- Creeper: al explotar te deja mareado y con la pantalla temblando 4 segundos.
+- Todos los cofres usan siempre la textura de cofre de regalo.
+
+CRAFTEOS (mesa de crafteo; D diamante, S palo, R tinte rojo, G tinte verde, B campana)
+Campana:  _ S _ / O O O / O _ O   (O lingote de oro)
+Espada:   _ D _ / _ D _ / R B G
+Pico:     D D D / _ S _ / R B G
+Hacha:    D D _ / D S _ / R B G
+Pala:     _ D _ / _ S _ / R B G
+Azada:    D D _ / _ S _ / R B G
+Cayado:   A R _ / _ S _ / _ B _   (A azúcar)
+Arco:     _ D H / R G H / _ D H   (H hilo)
+Escudo:   W V W / Y S Y / W B W   (W lana roja, V tinte verde, Y lingote de oro, S escudo, B campana)
+Espada de caramelo: _ H _ / V D R / _ B _   (H hielo compacto, V tinte verde, D espada de diamante, R tinte rojo, B campana)
+
+COMPILAR CON GITHUB
+1) Sube TODO el contenido de esta carpeta a tu repositorio (son menos de 100 archivos), incluida la carpeta oculta ".github".
+2) Pestaña "Actions": se compila solo. Baja "navidad-mod" de Artifacts (dentro está el .jar).
+3) Ponlo en mods con Fabric API 0.102.0 para 1.21.1.
+En tu PC: JDK 25 y ./gradlew build  ->  build/libs/navidad-mod-1.0.0.jar
+
+AJUSTES RÁPIDOS (en el código, carpeta src/main/java/com/navidad)
+RegaloShieldItem (escudo) · CaramelSwordItem (espada de caramelo) · Habilidades (poderes) · BastonItem (cayado)
+MobsNavidad (vida, esqueleto, creeper) · XmasArrows (flechas) · ModItems (daño y durabilidad del set)
+Posición en la mano: assets/navidad/models/item/*.json  (sección "display")

@@ -1,0 +1,34 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "tiene_oro": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:gold_ingot"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "tiene_oro"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "navidad:regalo_escudo",
+      "navidad:caramelo_espada",
+      "navidad:campana",
+      "navidad:navidad_espada",
+      "navidad:navidad_pico",
+      "navidad:navidad_hacha",
+      "navidad:navidad_pala",
+      "navidad:navidad_azada",
+      "navidad:navidad_baston",
+      "navidad:navidad_arco"
+    ]
+  }
+}

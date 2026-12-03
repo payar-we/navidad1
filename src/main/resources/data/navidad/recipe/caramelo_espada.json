@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" H ", "VDR", " B "],
+  "key": {
+    "H": {"item": "minecraft:packed_ice"},
+    "V": {"item": "minecraft:green_dye"},
+    "D": {"item": "minecraft:diamond_sword"},
+    "R": {"item": "minecraft:red_dye"},
+    "B": {"item": "minecraft:bell"}
+  },
+  "result": {"id": "navidad:caramelo_espada", "count": 1}
+}
